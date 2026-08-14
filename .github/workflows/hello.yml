@@ -1,0 +1,8 @@
+name: My test workflow
+on: push 
+jobs:
+    say-hello:
+        runs-on: ubuntu-latest
+        steps:
+            -name: Print a greeting
+            run: echo "Hello robot"
